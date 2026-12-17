@@ -30,15 +30,17 @@ I'm a product engineer with a computer science degree, based in Germany. I take 
 
 **In development:** [Brief](https://github.com/SPRTCS/brief-showcase), an AI-native mail client · [AIS Code](https://github.com/SPRTCS/ais-code-showcase), coding agents on your Mac, steered from your phone · [Orbit Desk](https://github.com/SPRTCS/orbit-desk-showcase), remote desktop for your own machines · [Lullu](https://github.com/SPRTCS/lullu-showcase), baby and pregnancy tracking synced through the parents' own iCloud
 
-## How I build
+## Engineering approach
 
-I work with AI coding agents every day, and I say so. They write much of the code. I decide what gets built, set the architecture and the constraints, read and test what comes back, and answer for what ships. The showcases explain those decisions, including the ones I got wrong first.
+I own each product end to end, from requirements and interface design to architecture, backend, release and operations. The same principles apply across all of them:
 
-Three habits come up in almost every project:
+- **Deterministic control over AI.** Models propose, code decides. Permissions, payments, outgoing messages and deletions are enforced in code, never by a prompt alone.
+- **Tests where failure is expensive.** Automated tests focus on [authorization](https://github.com/SPRTCS/imagy-showcase), [billing](https://github.com/SPRTCS/lori-stories-showcase), [sync](https://github.com/SPRTCS/brief-showcase) and [live data migrations](https://github.com/SPRTCS/cadence-showcase).
+- **Data safety by design.** When a step fails, the user's work is preserved and can be recovered.
+- **Repeatable releases.** Most apps are built in Xcode Cloud and go through TestFlight before the App Store. In [Voice Writer](https://github.com/SPRTCS/voice-writer-showcase), a failing test stops the release.
+- **Documented decisions.** Each showcase covers the key trade-offs, how the product is tested and its known limits.
 
-- **The model proposes, deterministic code decides.** Permissions, money, sending and deleting are never left to a prompt alone.
-- **Fail towards the user's own data.** If a step breaks, people keep their words, their recording, their draft.
-- **Show the limits.** Every showcase has a section on what does not work yet.
+AI coding agents are part of my daily workflow. I define the architecture and constraints, review and test the output, and take responsibility for everything that ships.
 
 ## Contact
 
